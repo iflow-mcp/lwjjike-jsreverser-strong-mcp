@@ -1,9 +1,11 @@
 {
-  "name": "js-reverse-mcp",
+  "name": "@iflow-mcp/lwjjike-jsreverser-strong-mcp",
   "version": "2.0.3",
   "description": "MCP server for JavaScript reverse engineering and debugging",
   "type": "module",
-  "bin": "./build/src/index.js",
+  "bin": {
+    "iflow-mcp-lwjjike-jsreverser-strong-mcp": "./build/src/index.js"
+  },
   "main": "index.js",
   "scripts": {
     "clean": "node -e \"require('fs').rmSync('build', {recursive: true, force: true})\"",
@@ -95,13 +97,13 @@
     "globals": "^16.4.0",
     "prettier": "^3.6.2",
     "puppeteer": "24.31.0",
-    "rollup": "4.53.3",
+    "rollup": "^4.53.3",
     "rollup-plugin-cleanup": "^3.2.1",
     "rollup-plugin-license": "^3.6.0",
     "sinon": "^21.0.0",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.43.0",
-    "yargs": "18.0.0"
+    "yargs": "^18.0.0"
   },
   "engines": {
     "node": "^20.19.0 || ^22.12.0 || >=23"
